@@ -71,14 +71,6 @@ tempo execução em ns: 1697422
 
 
 
-// formatador dia/mes/ano hora:minuto:segundo:nanosegundos
-//DateTimeFormatter formatadorGmt = DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm:ss.SSS").withZone(ZoneOffset.UTC);
-//DateTimeFormatter formatadorLocal = DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm:ss.SSS").withZone(ZoneId.systemDefault());
-        
-//DateTimeFormatter formatador = DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm:ss.SSS");
-		
-
-
 
 
  
